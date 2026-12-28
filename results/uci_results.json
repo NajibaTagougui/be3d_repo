@@ -1,0 +1,1077 @@
+{
+ "classification": {
+  "static|PD (all) vs control|BE (all)": {
+   "auc": 0.8021857923497268,
+   "ci": [
+    0.6624878489531405,
+    0.9180005880795112
+   ],
+   "n": 76,
+   "n_pos": 61,
+   "p_perm": 0.002
+  },
+  "static|PD (all) vs control|BE timing": {
+   "auc": 0.7978142076502732,
+   "ci": [
+    0.6746079234972677,
+    0.9010430975274726
+   ],
+   "n": 76,
+   "n_pos": 61
+  },
+  "static|PD (all) vs control|BE geometry": {
+   "auc": 0.5573770491803278,
+   "ci": [
+    0.40973475407112,
+    0.7005588285519124
+   ],
+   "n": 76,
+   "n_pos": 61
+  },
+  "static|PD (all) vs control|SLN (all)": {
+   "auc": 0.8032786885245902,
+   "ci": [
+    0.674976869944184,
+    0.90674961778908
+   ],
+   "n": 76,
+   "n_pos": 61
+  },
+  "static|PD (all) vs control|Global kinematics": {
+   "auc": 0.7759562841530054,
+   "ci": [
+    0.6575757575757576,
+    0.877611067108295
+   ],
+   "n": 76,
+   "n_pos": 61,
+   "p_perm": 0.002
+  },
+  "static|PD (all) vs control|Pressure/grip": {
+   "auc": 0.7770491803278688,
+   "ci": [
+    0.5941963109354413,
+    0.9389500457441041
+   ],
+   "n": 76,
+   "n_pos": 61
+  },
+  "static|PD (all) vs control|Acquisition only": {
+   "auc": 0.7814207650273225,
+   "ci": [
+    0.644729259811227,
+    0.9044316789215685
+   ],
+   "n": 76,
+   "n_pos": 61
+  },
+  "static|PD (all) vs control|BE shape (speed-invariant)": {
+   "auc": 0.7814207650273224,
+   "ci": [
+    0.6617826617826618,
+    0.8864712045019156
+   ],
+   "n": 76,
+   "n_pos": 61
+  },
+  "static|PD (all) vs control|SLN shape (speed-invariant)": {
+   "auc": 0.8306010928961749,
+   "ci": [
+    0.7228271240964608,
+    0.920227437670765
+   ],
+   "n": 76,
+   "n_pos": 61
+  },
+  "static|PD (all) vs control|Global dimensionless": {
+   "auc": 0.7486338797814207,
+   "ci": [
+    0.6107133556547619,
+    0.8763265378834991
+   ],
+   "n": 76,
+   "n_pos": 61
+  },
+  "static|pd_new vs control|BE (all)": {
+   "auc": 0.8240740740740741,
+   "ci": [
+    0.6931785275535275,
+    0.9314814814814814
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|BE timing": {
+   "auc": 0.8518518518518519,
+   "ci": [
+    0.7423999611499613,
+    0.9444444444444444
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|BE geometry": {
+   "auc": 0.6851851851851851,
+   "ci": [
+    0.5166548582995951,
+    0.8380711722488037
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|SLN (all)": {
+   "auc": 0.8518518518518519,
+   "ci": [
+    0.7307692307692307,
+    0.9537016873522062
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|Global kinematics": {
+   "auc": 0.9111111111111111,
+   "ci": [
+    0.8235074157868275,
+    0.9774215872307177
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|Pressure/grip": {
+   "auc": 0.774074074074074,
+   "ci": [
+    0.5872486772486772,
+    0.9337689393939395
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|Acquisition only": {
+   "auc": 0.7462962962962962,
+   "ci": [
+    0.5916714539551909,
+    0.8789187704880712
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|BE shape (speed-invariant)": {
+   "auc": 0.8777777777777778,
+   "ci": [
+    0.7777537485582467,
+    0.9635645933014354
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|SLN shape (speed-invariant)": {
+   "auc": 0.8055555555555556,
+   "ci": [
+    0.6790008960573476,
+    0.9124639249639249
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_new vs control|Global dimensionless": {
+   "auc": 0.8388888888888889,
+   "ci": [
+    0.7063293650793651,
+    0.9446631493506492
+   ],
+   "n": 51,
+   "n_pos": 36
+  },
+  "static|pd_hw vs control|BE (all)": {
+   "auc": 0.6373333333333333,
+   "ci": [
+    0.45866616541353383,
+    0.820980903665814
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|BE timing": {
+   "auc": 0.6613333333333332,
+   "ci": [
+    0.48584285569825064,
+    0.8243747261266727
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|BE geometry": {
+   "auc": 0.4026666666666667,
+   "ci": [
+    0.23017902813299235,
+    0.5866666666666667
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|SLN (all)": {
+   "auc": 0.76,
+   "ci": [
+    0.5981755952380954,
+    0.9047917599641736
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|Global kinematics": {
+   "auc": 0.6906666666666667,
+   "ci": [
+    0.5146516624040921,
+    0.8450338541666664
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|Pressure/grip": {
+   "auc": 0.7893333333333332,
+   "ci": [
+    0.6189085258778353,
+    0.9386962406015036
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|Acquisition only": {
+   "auc": 0.9333333333333333,
+   "ci": [
+    0.7857142857142857,
+    1.0
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|BE shape (speed-invariant)": {
+   "auc": 0.7653333333333334,
+   "ci": [
+    0.6054653645833333,
+    0.8951406649616368
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|SLN shape (speed-invariant)": {
+   "auc": 0.7973333333333333,
+   "ci": [
+    0.6399970238095238,
+    0.9323219709079282
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|pd_hw vs control|Global dimensionless": {
+   "auc": 0.6320000000000001,
+   "ci": [
+    0.4531140105498721,
+    0.800595238095238
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "static|CONTROL: pd_hw vs pd_new|BE (all)": {
+   "auc": 0.7877777777777777,
+   "ci": [
+    0.662713563376279,
+    0.8986025798525799
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|BE timing": {
+   "auc": 0.8500000000000001,
+   "ci": [
+    0.7406498015873015,
+    0.9355703463203462
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|BE geometry": {
+   "auc": 0.68,
+   "ci": [
+    0.5366618541033434,
+    0.8198329823329823
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|SLN (all)": {
+   "auc": 0.8422222222222223,
+   "ci": [
+    0.7321858974358975,
+    0.9299999999999999
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|Global kinematics": {
+   "auc": 0.8177777777777778,
+   "ci": [
+    0.6990588501887129,
+    0.9166895604395603
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|Pressure/grip": {
+   "auc": 0.6088888888888888,
+   "ci": [
+    0.46887690631808276,
+    0.7482811524859578
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|Acquisition only": {
+   "auc": 1.0,
+   "ci": [
+    0.9999999999999999,
+    1.0
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|BE shape (speed-invariant)": {
+   "auc": 0.7088888888888889,
+   "ci": [
+    0.5638886066517645,
+    0.8362162263024331
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|SLN shape (speed-invariant)": {
+   "auc": 0.4377777777777777,
+   "ci": [
+    0.29331249424334527,
+    0.5878444090543632
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "static|CONTROL: pd_hw vs pd_new|Global dimensionless": {
+   "auc": 0.7644444444444445,
+   "ci": [
+    0.6362388760711931,
+    0.8847044748794957
+   ],
+   "n": 61,
+   "n_pos": 36
+  },
+  "dynamic|PD (all) vs control|BE (all)": {
+   "auc": 0.8339181286549708,
+   "ci": [
+    0.7222191220238096,
+    0.9284697274731785
+   ],
+   "n": 72,
+   "n_pos": 57,
+   "p_perm": 0.001
+  },
+  "dynamic|PD (all) vs control|BE timing": {
+   "auc": 0.8912280701754386,
+   "ci": [
+    0.8083258928571427,
+    0.9587603569591414
+   ],
+   "n": 72,
+   "n_pos": 57
+  },
+  "dynamic|PD (all) vs control|BE geometry": {
+   "auc": 0.6842105263157894,
+   "ci": [
+    0.5241163643572208,
+    0.8263642620057428
+   ],
+   "n": 72,
+   "n_pos": 57
+  },
+  "dynamic|PD (all) vs control|SLN (all)": {
+   "auc": 0.7859649122807018,
+   "ci": [
+    0.6587106072588151,
+    0.9012384259259261
+   ],
+   "n": 72,
+   "n_pos": 57
+  },
+  "dynamic|PD (all) vs control|Global kinematics": {
+   "auc": 0.8198830409356724,
+   "ci": [
+    0.7211491935483871,
+    0.9125766685984739
+   ],
+   "n": 72,
+   "n_pos": 57,
+   "p_perm": 0.001
+  },
+  "dynamic|PD (all) vs control|Pressure/grip": {
+   "auc": 0.8058479532163744,
+   "ci": [
+    0.6572008262085915,
+    0.9267839687194526
+   ],
+   "n": 72,
+   "n_pos": 57
+  },
+  "dynamic|PD (all) vs control|Acquisition only": {
+   "auc": 0.8128654970760234,
+   "ci": [
+    0.6833295306388527,
+    0.9236540381608216
+   ],
+   "n": 72,
+   "n_pos": 57
+  },
+  "dynamic|PD (all) vs control|BE shape (speed-invariant)": {
+   "auc": 0.7941520467836257,
+   "ci": [
+    0.6711674152419589,
+    0.9009206947060054
+   ],
+   "n": 72,
+   "n_pos": 57
+  },
+  "dynamic|PD (all) vs control|SLN shape (speed-invariant)": {
+   "auc": 0.6584795321637427,
+   "ci": [
+    0.5061576354679802,
+    0.7986304012345679
+   ],
+   "n": 72,
+   "n_pos": 57
+  },
+  "dynamic|PD (all) vs control|Global dimensionless": {
+   "auc": 0.7929824561403509,
+   "ci": [
+    0.6819171063311688,
+    0.8909535412605588
+   ],
+   "n": 72,
+   "n_pos": 57
+  },
+  "dynamic|pd_new vs control|BE (all)": {
+   "auc": 0.9833333333333333,
+   "ci": [
+    0.9411764705882353,
+    1.0
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|BE timing": {
+   "auc": 1.0,
+   "ci": [
+    0.9999999999999999,
+    1.0
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|BE geometry": {
+   "auc": 0.8562500000000001,
+   "ci": [
+    0.7445851370851372,
+    0.9496068548387097
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|SLN (all)": {
+   "auc": 0.90625,
+   "ci": [
+    0.810339966295048,
+    0.9812183868762815
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|Global kinematics": {
+   "auc": 0.94375,
+   "ci": [
+    0.8705497198879552,
+    0.9923455854490337
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|Pressure/grip": {
+   "auc": 0.8583333333333334,
+   "ci": [
+    0.7238090437788018,
+    0.9621222358722358
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|Acquisition only": {
+   "auc": 0.8270833333333334,
+   "ci": [
+    0.691505856374808,
+    0.9372294372294372
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|BE shape (speed-invariant)": {
+   "auc": 0.8250000000000001,
+   "ci": [
+    0.6980277514231499,
+    0.9314516129032258
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|SLN shape (speed-invariant)": {
+   "auc": 0.5833333333333334,
+   "ci": [
+    0.4094658553076403,
+    0.7541666666666667
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_new vs control|Global dimensionless": {
+   "auc": 0.9291666666666667,
+   "ci": [
+    0.8484047127622979,
+    0.9904880413703943
+   ],
+   "n": 47,
+   "n_pos": 32
+  },
+  "dynamic|pd_hw vs control|BE (all)": {
+   "auc": 0.7573333333333334,
+   "ci": [
+    0.578940350877193,
+    0.9122861842105263
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|BE timing": {
+   "auc": 0.7493333333333334,
+   "ci": [
+    0.5866616541353383,
+    0.8901238095238095
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|BE geometry": {
+   "auc": 0.6826666666666668,
+   "ci": [
+    0.5118571428571429,
+    0.8515625
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|SLN (all)": {
+   "auc": 0.8773333333333333,
+   "ci": [
+    0.7493275985663083,
+    0.9765729899296675
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|Global kinematics": {
+   "auc": 0.5706666666666667,
+   "ci": [
+    0.3932962382445141,
+    0.7470804080179078
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|Pressure/grip": {
+   "auc": 0.8346666666666667,
+   "ci": [
+    0.6900929418103449,
+    0.9487212276214835
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|Acquisition only": {
+   "auc": 0.9333333333333333,
+   "ci": [
+    0.7857142857142857,
+    1.0
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|BE shape (speed-invariant)": {
+   "auc": 0.688,
+   "ci": [
+    0.5078369905956113,
+    0.8518817204301073
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|SLN shape (speed-invariant)": {
+   "auc": 0.7893333333333333,
+   "ci": [
+    0.629328021978022,
+    0.9258546139140766
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|pd_hw vs control|Global dimensionless": {
+   "auc": 0.5893333333333334,
+   "ci": [
+    0.4073884626314294,
+    0.7708414968652038
+   ],
+   "n": 40,
+   "n_pos": 25
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|BE (all)": {
+   "auc": 0.795,
+   "ci": [
+    0.6537334104938272,
+    0.9076427909994581
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|BE timing": {
+   "auc": 0.8225,
+   "ci": [
+    0.6931670875420876,
+    0.9268125297950103
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|BE geometry": {
+   "auc": 0.7825,
+   "ci": [
+    0.6432424090757424,
+    0.8975350478355594
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|SLN (all)": {
+   "auc": 0.8337500000000001,
+   "ci": [
+    0.7209580928330928,
+    0.9350784632034631
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|Global kinematics": {
+   "auc": 0.8612500000000001,
+   "ci": [
+    0.7451503929970116,
+    0.95125
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|Pressure/grip": {
+   "auc": 0.52,
+   "ci": [
+    0.3636195286195286,
+    0.6703769841269841
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|Acquisition only": {
+   "auc": 1.0,
+   "ci": [
+    0.9999999999999999,
+    1.0
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|BE shape (speed-invariant)": {
+   "auc": 0.6337499999999998,
+   "ci": [
+    0.4795317603134232,
+    0.7870336082836081
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|SLN shape (speed-invariant)": {
+   "auc": 0.57375,
+   "ci": [
+    0.41666666666666663,
+    0.7320221774193548
+   ],
+   "n": 57,
+   "n_pos": 32
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|Global dimensionless": {
+   "auc": 0.83,
+   "ci": [
+    0.6980609418282548,
+    0.9368767726526347
+   ],
+   "n": 57,
+   "n_pos": 32
+  }
+ },
+ "paired_auc_diff": {
+  "static|PD (all) vs control|BE (all) - Global kinematics": {
+   "diff": 0.02622950819672132,
+   "ci": [
+    -0.11599567099567103,
+    0.17578232314560427
+   ]
+  },
+  "static|PD (all) vs control|BE shape (speed-invariant) - Global dimensionless": {
+   "diff": 0.032786885245901676,
+   "ci": [
+    -0.07617972350230412,
+    0.14163786482334872
+   ]
+  },
+  "static|PD (all) vs control|BE (all) - SLN (all)": {
+   "diff": -0.0010928961748634114,
+   "ci": [
+    -0.1216593514475732,
+    0.11848318348318304
+   ]
+  },
+  "static|PD (all) vs control|BE shape (speed-invariant) - SLN shape (speed-invariant)": {
+   "diff": -0.049180327868852514,
+   "ci": [
+    -0.16957255747126435,
+    0.0775631594084435
+   ]
+  },
+  "static|pd_new vs control|BE (all) - Global kinematics": {
+   "diff": -0.08703703703703702,
+   "ci": [
+    -0.2142857142857143,
+    0.02996794871794843
+   ]
+  },
+  "static|pd_new vs control|BE shape (speed-invariant) - Global dimensionless": {
+   "diff": 0.03888888888888886,
+   "ci": [
+    -0.09111417657045853,
+    0.17953900328900324
+   ]
+  },
+  "static|pd_new vs control|BE (all) - SLN (all)": {
+   "diff": -0.02777777777777779,
+   "ci": [
+    -0.13470381957224056,
+    0.06785714285714284
+   ]
+  },
+  "static|pd_new vs control|BE shape (speed-invariant) - SLN shape (speed-invariant)": {
+   "diff": 0.07222222222222219,
+   "ci": [
+    -0.0446631493506493,
+    0.20299603174603179
+   ]
+  },
+  "static|pd_hw vs control|BE (all) - Global kinematics": {
+   "diff": -0.053333333333333344,
+   "ci": [
+    -0.22982226107226106,
+    0.12282750144592233
+   ]
+  },
+  "static|pd_hw vs control|BE shape (speed-invariant) - Global dimensionless": {
+   "diff": 0.1333333333333333,
+   "ci": [
+    -0.03535353535353536,
+    0.30221861471861466
+   ]
+  },
+  "static|pd_hw vs control|BE (all) - SLN (all)": {
+   "diff": -0.1226666666666667,
+   "ci": [
+    -0.34135654761904777,
+    0.0911954365079363
+   ]
+  },
+  "static|pd_hw vs control|BE shape (speed-invariant) - SLN shape (speed-invariant)": {
+   "diff": -0.03199999999999992,
+   "ci": [
+    -0.2023880952380954,
+    0.1396081349206349
+   ]
+  },
+  "static|CONTROL: pd_hw vs pd_new|BE (all) - Global kinematics": {
+   "diff": -0.030000000000000138,
+   "ci": [
+    -0.16710137940897973,
+    0.10839499647639175
+   ]
+  },
+  "static|CONTROL: pd_hw vs pd_new|BE shape (speed-invariant) - Global dimensionless": {
+   "diff": -0.05555555555555558,
+   "ci": [
+    -0.25288298762333616,
+    0.13725821409644934
+   ]
+  },
+  "static|CONTROL: pd_hw vs pd_new|BE (all) - SLN (all)": {
+   "diff": -0.05444444444444463,
+   "ci": [
+    -0.17671428571428568,
+    0.048083524027459856
+   ]
+  },
+  "static|CONTROL: pd_hw vs pd_new|BE shape (speed-invariant) - SLN shape (speed-invariant)": {
+   "diff": 0.2711111111111112,
+   "ci": [
+    0.0881576445233266,
+    0.44393292682926816
+   ]
+  },
+  "dynamic|PD (all) vs control|BE (all) - Global kinematics": {
+   "diff": 0.0140350877192984,
+   "ci": [
+    -0.10054050355774488,
+    0.12838950892857112
+   ]
+  },
+  "dynamic|PD (all) vs control|BE shape (speed-invariant) - Global dimensionless": {
+   "diff": 0.0011695906432748204,
+   "ci": [
+    -0.1651847256227379,
+    0.15790827377084685
+   ]
+  },
+  "dynamic|PD (all) vs control|BE (all) - SLN (all)": {
+   "diff": 0.04795321637426908,
+   "ci": [
+    -0.07005140415424738,
+    0.16163979698462447
+   ]
+  },
+  "dynamic|PD (all) vs control|BE shape (speed-invariant) - SLN shape (speed-invariant)": {
+   "diff": 0.13567251461988306,
+   "ci": [
+    -0.01850369458128095,
+    0.28770966748090926
+   ]
+  },
+  "dynamic|pd_new vs control|BE (all) - Global kinematics": {
+   "diff": 0.039583333333333304,
+   "ci": [
+    -0.021818181818181848,
+    0.11686718453959827
+   ]
+  },
+  "dynamic|pd_new vs control|BE shape (speed-invariant) - Global dimensionless": {
+   "diff": -0.10416666666666663,
+   "ci": [
+    -0.25002394636015324,
+    0.04767378215654053
+   ]
+  },
+  "dynamic|pd_new vs control|BE (all) - SLN (all)": {
+   "diff": 0.07708333333333328,
+   "ci": [
+    -0.0055628654970761105,
+    0.17711027298850554
+   ]
+  },
+  "dynamic|pd_new vs control|BE shape (speed-invariant) - SLN shape (speed-invariant)": {
+   "diff": 0.2416666666666667,
+   "ci": [
+    0.06334298871063598,
+    0.4271205357142855
+   ]
+  },
+  "dynamic|pd_hw vs control|BE (all) - Global kinematics": {
+   "diff": 0.18666666666666676,
+   "ci": [
+    -0.028134996672786423,
+    0.38542074843260193
+   ]
+  },
+  "dynamic|pd_hw vs control|BE shape (speed-invariant) - Global dimensionless": {
+   "diff": 0.09866666666666657,
+   "ci": [
+    -0.10544444444444437,
+    0.28801153846153843
+   ]
+  },
+  "dynamic|pd_hw vs control|BE (all) - SLN (all)": {
+   "diff": -0.11999999999999988,
+   "ci": [
+    -0.2601202239789196,
+    0.011904761904761862
+   ]
+  },
+  "dynamic|pd_hw vs control|BE shape (speed-invariant) - SLN shape (speed-invariant)": {
+   "diff": -0.10133333333333339,
+   "ci": [
+    -0.2763640873015874,
+    0.10355113636363633
+   ]
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|BE (all) - Global kinematics": {
+   "diff": -0.06625000000000003,
+   "ci": [
+    -0.17012987012987002,
+    0.01791706562685034
+   ]
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|BE shape (speed-invariant) - Global dimensionless": {
+   "diff": -0.19625000000000015,
+   "ci": [
+    -0.3371299063839387,
+    -0.06787037037037051
+   ]
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|BE (all) - SLN (all)": {
+   "diff": -0.03875000000000006,
+   "ci": [
+    -0.15080505952380954,
+    0.07031406753013383
+   ]
+  },
+  "dynamic|CONTROL: pd_hw vs pd_new|BE shape (speed-invariant) - SLN shape (speed-invariant)": {
+   "diff": 0.05999999999999983,
+   "ci": [
+    -0.11240223177723185,
+    0.2285362554112554
+   ]
+  }
+ },
+ "univariate_auc": {
+  "static|bl_duration": {
+   "pd_vs_control": 0.3628415300546448,
+   "pd_new_vs_pd_hw": 0.23777777777777778
+  },
+  "static|bl_mean_speed": {
+   "pd_vs_control": 0.6710382513661202,
+   "pd_new_vs_pd_hw": 0.8166666666666667
+  },
+  "static|bl_peak_speed": {
+   "pd_vs_control": 0.7617486338797814,
+   "pd_new_vs_pd_hw": 0.7944444444444444
+  },
+  "static|bl_sparc": {
+   "pd_vs_control": 0.4065573770491803,
+   "pd_new_vs_pd_hw": 0.5388888888888889
+  },
+  "static|bl_tremor_frac": {
+   "pd_vs_control": 0.6426229508196721,
+   "pd_new_vs_pd_hw": 0.5888888888888889
+  },
+  "static|bl_log_norm_jerk": {
+   "pd_vs_control": 0.34207650273224044,
+   "pd_new_vs_pd_hw": 0.23
+  },
+  "static|n_strokes_all": {
+   "pd_vs_control": 0.3923497267759563,
+   "pd_new_vs_pd_hw": 0.3238888888888889
+  },
+  "static|alpha_mean": {
+   "pd_vs_control": 0.7453551912568306,
+   "pd_new_vs_pd_hw": 0.44222222222222224
+  },
+  "static|beta_mean": {
+   "pd_vs_control": 0.7836065573770492,
+   "pd_new_vs_pd_hw": 0.4633333333333333
+  },
+  "static|t_peak_mean": {
+   "pd_vs_control": 0.5672131147540984,
+   "pd_new_vs_pd_hw": 0.5077777777777778
+  },
+  "static|a_mean": {
+   "pd_vs_control": 0.6404371584699453,
+   "pd_new_vs_pd_hw": 0.7266666666666667
+  },
+  "static|line_frac": {
+   "pd_vs_control": 0.35300546448087433,
+   "pd_new_vs_pd_hw": 0.26166666666666666
+  },
+  "static|p_mean": {
+   "pd_vs_control": 0.2786885245901639,
+   "pd_new_vs_pd_hw": 0.5822222222222222
+  },
+  "static|dt_native_ms": {
+   "pd_vs_control": 0.6715846994535519,
+   "pd_new_vs_pd_hw": 0.0
+  },
+  "static|dup_frac": {
+   "pd_vs_control": 0.3016393442622951,
+   "pd_new_vs_pd_hw": 0.2688888888888889
+  },
+  "dynamic|bl_duration": {
+   "pd_vs_control": 0.30292397660818715,
+   "pd_new_vs_pd_hw": 0.153125
+  },
+  "dynamic|bl_mean_speed": {
+   "pd_vs_control": 0.7298245614035088,
+   "pd_new_vs_pd_hw": 0.91
+  },
+  "dynamic|bl_peak_speed": {
+   "pd_vs_control": 0.7988304093567251,
+   "pd_new_vs_pd_hw": 0.88625
+  },
+  "dynamic|bl_sparc": {
+   "pd_vs_control": 0.5450292397660819,
+   "pd_new_vs_pd_hw": 0.63375
+  },
+  "dynamic|bl_tremor_frac": {
+   "pd_vs_control": 0.5976608187134503,
+   "pd_new_vs_pd_hw": 0.43875
+  },
+  "dynamic|bl_log_norm_jerk": {
+   "pd_vs_control": 0.32046783625730996,
+   "pd_new_vs_pd_hw": 0.18625
+  },
+  "dynamic|n_strokes_all": {
+   "pd_vs_control": 0.32748538011695905,
+   "pd_new_vs_pd_hw": 0.208125
+  },
+  "dynamic|alpha_mean": {
+   "pd_vs_control": 0.783625730994152,
+   "pd_new_vs_pd_hw": 0.40625
+  },
+  "dynamic|beta_mean": {
+   "pd_vs_control": 0.7684210526315789,
+   "pd_new_vs_pd_hw": 0.39875
+  },
+  "dynamic|t_peak_mean": {
+   "pd_vs_control": 0.46900584795321637,
+   "pd_new_vs_pd_hw": 0.525
+  },
+  "dynamic|a_mean": {
+   "pd_vs_control": 0.695906432748538,
+   "pd_new_vs_pd_hw": 0.85625
+  },
+  "dynamic|line_frac": {
+   "pd_vs_control": 0.3321637426900585,
+   "pd_new_vs_pd_hw": 0.218125
+  },
+  "dynamic|p_mean": {
+   "pd_vs_control": 0.2818713450292398,
+   "pd_new_vs_pd_hw": 0.5175
+  },
+  "dynamic|dt_native_ms": {
+   "pd_vs_control": 0.6859649122807018,
+   "pd_new_vs_pd_hw": 0.0
+  },
+  "dynamic|dup_frac": {
+   "pd_vs_control": 0.2994152046783626,
+   "pd_new_vs_pd_hw": 0.1725
+  }
+ },
+ "n_perm": 999
+}

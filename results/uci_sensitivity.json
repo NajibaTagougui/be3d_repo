@@ -1,0 +1,1164 @@
+{
+ "cutoff 8 Hz": {
+  "static|PD (all) vs control|BE (all)": 0.7672131147540984,
+  "static|PD (all) vs control|Global kinematics": 0.7169398907103824,
+  "static|PD (all) vs control|BE shape": 0.7715846994535519,
+  "static|PD (all) vs control|Global dimensionless": 0.6786885245901639,
+  "static|CONTROL: pd_hw vs pd_new|BE (all)": 0.7888888888888889,
+  "static|CONTROL: pd_hw vs pd_new|Global kinematics": 0.8255555555555555,
+  "static|CONTROL: pd_hw vs pd_new|BE shape": 0.6544444444444445,
+  "static|CONTROL: pd_hw vs pd_new|Global dimensionless": 0.73,
+  "static|transfer A->B|BE shape": 0.7827513227513226,
+  "static|transfer B->A|BE shape": 0.7222857142857142,
+  "static|transfer A->B|Global kinematics": 0.7308465608465609,
+  "static|transfer B->A|Global kinematics": 0.5506285714285715,
+  "dynamic|PD (all) vs control|BE (all)": 0.8327485380116959,
+  "dynamic|PD (all) vs control|Global kinematics": 0.8023391812865498,
+  "dynamic|PD (all) vs control|BE shape": 0.7228070175438597,
+  "dynamic|PD (all) vs control|Global dimensionless": 0.7707602339181285,
+  "dynamic|CONTROL: pd_hw vs pd_new|BE (all)": 0.7849999999999999,
+  "dynamic|CONTROL: pd_hw vs pd_new|Global kinematics": 0.8724999999999999,
+  "dynamic|CONTROL: pd_hw vs pd_new|BE shape": 0.47375,
+  "dynamic|CONTROL: pd_hw vs pd_new|Global dimensionless": 0.8012499999999999,
+  "dynamic|transfer A->B|BE shape": 0.7453869047619048,
+  "dynamic|transfer B->A|BE shape": 0.7677714285714287,
+  "dynamic|transfer A->B|Global kinematics": 0.7783035714285714,
+  "dynamic|transfer B->A|Global kinematics": 0.5451047619047619
+ },
+ "cutoff 20 Hz": {
+  "static|PD (all) vs control|BE (all)": 0.6775956284153004,
+  "static|PD (all) vs control|Global kinematics": 0.7672131147540984,
+  "static|PD (all) vs control|BE shape": 0.6918032786885246,
+  "static|PD (all) vs control|Global dimensionless": 0.7530054644808744,
+  "static|CONTROL: pd_hw vs pd_new|BE (all)": 0.8255555555555556,
+  "static|CONTROL: pd_hw vs pd_new|Global kinematics": 0.8388888888888889,
+  "static|CONTROL: pd_hw vs pd_new|BE shape": 0.6866666666666666,
+  "static|CONTROL: pd_hw vs pd_new|Global dimensionless": 0.7999999999999999,
+  "static|transfer A->B|BE shape": 0.6993121693121693,
+  "static|transfer B->A|BE shape": 0.5340571428571429,
+  "static|transfer A->B|Global kinematics": 0.8705026455026453,
+  "static|transfer B->A|Global kinematics": 0.5982857142857142,
+  "dynamic|PD (all) vs control|BE (all)": 0.7988304093567252,
+  "dynamic|PD (all) vs control|Global kinematics": 0.767251461988304,
+  "dynamic|PD (all) vs control|BE shape": 0.8011695906432748,
+  "dynamic|PD (all) vs control|Global dimensionless": 0.7567251461988305,
+  "dynamic|CONTROL: pd_hw vs pd_new|BE (all)": 0.8275,
+  "dynamic|CONTROL: pd_hw vs pd_new|Global kinematics": 0.86875,
+  "dynamic|CONTROL: pd_hw vs pd_new|BE shape": 0.6975,
+  "dynamic|CONTROL: pd_hw vs pd_new|Global dimensionless": 0.855,
+  "dynamic|transfer A->B|BE shape": 0.7768452380952382,
+  "dynamic|transfer B->A|BE shape": 0.7448,
+  "dynamic|transfer A->B|Global kinematics": 0.7628571428571428,
+  "dynamic|transfer B->A|Global kinematics": 0.5698285714285715
+ },
+ "prominence 20%": {
+  "static|PD (all) vs control|BE (all)": 0.7289617486338799,
+  "static|PD (all) vs control|Global kinematics": 0.7759562841530054,
+  "static|PD (all) vs control|BE shape": 0.7792349726775956,
+  "static|PD (all) vs control|Global dimensionless": 0.7486338797814207,
+  "static|CONTROL: pd_hw vs pd_new|BE (all)": 0.7011111111111111,
+  "static|CONTROL: pd_hw vs pd_new|Global kinematics": 0.8177777777777778,
+  "static|CONTROL: pd_hw vs pd_new|BE shape": 0.5433333333333333,
+  "static|CONTROL: pd_hw vs pd_new|Global dimensionless": 0.7644444444444445,
+  "static|transfer A->B|BE shape": 0.7093121693121692,
+  "static|transfer B->A|BE shape": 0.7903999999999999,
+  "static|transfer A->B|Global kinematics": 0.843095238095238,
+  "static|transfer B->A|Global kinematics": 0.6188571428571428,
+  "dynamic|PD (all) vs control|BE (all)": 0.8502923976608188,
+  "dynamic|PD (all) vs control|Global kinematics": 0.8198830409356724,
+  "dynamic|PD (all) vs control|BE shape": 0.750877192982456,
+  "dynamic|PD (all) vs control|Global dimensionless": 0.7929824561403509,
+  "dynamic|CONTROL: pd_hw vs pd_new|BE (all)": 0.8287499999999999,
+  "dynamic|CONTROL: pd_hw vs pd_new|Global kinematics": 0.8612500000000001,
+  "dynamic|CONTROL: pd_hw vs pd_new|BE shape": 0.55375,
+  "dynamic|CONTROL: pd_hw vs pd_new|Global dimensionless": 0.83,
+  "dynamic|transfer A->B|BE shape": 0.7872619047619047,
+  "dynamic|transfer B->A|BE shape": 0.722057142857143,
+  "dynamic|transfer A->B|Global kinematics": 0.8061904761904763,
+  "dynamic|transfer B->A|Global kinematics": 0.5611047619047619
+ },
+ "_audit": {
+  "cutoff 8 Hz|static|BE (all)": {
+   "A_task": 0.7672131147540984,
+   "p_task": 0.009,
+   "A_batch": 0.7888888888888889,
+   "p_batch": 0.002,
+   "SI": 0.519489027186374,
+   "SI_ci": [
+    0.3707005964995088,
+    0.7129173683488752
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.024
+  },
+  "cutoff 8 Hz|static|BE timing": {
+   "A_task": 0.7639344262295082,
+   "p_task": 0.004,
+   "A_batch": 0.8155555555555556,
+   "p_batch": 0.001,
+   "SI": 0.5445401395611994,
+   "SI_ci": [
+    0.40557813977887974,
+    0.7243210174517268
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 8 Hz|static|BE geometry": {
+   "A_task": 0.6032786885245902,
+   "p_task": 0.095,
+   "A_batch": 0.7144444444444444,
+   "p_batch": 0.009,
+   "SI": 0.6749412371725046,
+   "SI_ci": [
+    0.34829391903530044,
+    1.0
+   ],
+   "SI_reportable": false,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.063
+  },
+  "cutoff 8 Hz|static|SLN (all)": {
+   "A_task": 0.7092896174863388,
+   "p_task": 0.016,
+   "A_batch": 0.7977777777777778,
+   "p_batch": 0.002,
+   "SI": 0.5872548315252533,
+   "SI_ci": [
+    0.4185367184129444,
+    0.8235939676354428
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.024
+  },
+  "cutoff 8 Hz|static|Global kinematics": {
+   "A_task": 0.7169398907103826,
+   "p_task": 0.008,
+   "A_batch": 0.8255555555555556,
+   "p_batch": 0.001,
+   "SI": 0.6001074438438035,
+   "SI_ci": [
+    0.46521875556121506,
+    0.7869166980622975
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 8 Hz|static|Pressure/grip": {
+   "A_task": 0.7770491803278688,
+   "p_task": 0.001,
+   "A_batch": 0.6088888888888889,
+   "p_batch": 0.061,
+   "SI": 0.2821408344345857,
+   "SI_ci": [
+    0.0,
+    0.576954027012994
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.305
+  },
+  "cutoff 8 Hz|static|BE shape (speed-invariant)": {
+   "A_task": 0.7715846994535519,
+   "p_task": 0.004,
+   "A_batch": 0.6544444444444445,
+   "p_batch": 0.022,
+   "SI": 0.36252084313138666,
+   "SI_ci": [
+    0.008289829640729695,
+    0.5999804754088519
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.132
+  },
+  "cutoff 8 Hz|static|SLN shape (speed-invariant)": {
+   "A_task": 0.7387978142076502,
+   "p_task": 0.006,
+   "A_batch": 0.4711111111111111,
+   "p_batch": 0.478,
+   "SI": 0.0,
+   "SI_ci": [
+    0.0,
+    0.3223705554144694
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.944
+  },
+  "cutoff 8 Hz|static|Global dimensionless": {
+   "A_task": 0.6786885245901639,
+   "p_task": 0.02,
+   "A_batch": 0.73,
+   "p_batch": 0.001,
+   "SI": 0.5627757721620538,
+   "SI_ci": [
+    0.3096352756909749,
+    0.8735024493540168
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 8 Hz|dynamic|BE (all)": {
+   "A_task": 0.8327485380116959,
+   "p_task": 0.002,
+   "A_batch": 0.785,
+   "p_batch": 0.004,
+   "SI": 0.4613527713352582,
+   "SI_ci": [
+    0.30352156226038196,
+    0.6031734536084823
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.032
+  },
+  "cutoff 8 Hz|dynamic|BE timing": {
+   "A_task": 0.8690058479532163,
+   "p_task": 0.001,
+   "A_batch": 0.80625,
+   "p_batch": 0.001,
+   "SI": 0.453531799729364,
+   "SI_ci": [
+    0.3029443911242659,
+    0.5815294935615466
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 8 Hz|dynamic|BE geometry": {
+   "A_task": 0.7871345029239766,
+   "p_task": 0.002,
+   "A_batch": 0.76875,
+   "p_batch": 0.002,
+   "SI": 0.4834637385758433,
+   "SI_ci": [
+    0.3182843037372248,
+    0.624501283296533
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.024
+  },
+  "cutoff 8 Hz|dynamic|SLN (all)": {
+   "A_task": 0.7941520467836257,
+   "p_task": 0.002,
+   "A_batch": 0.775,
+   "p_batch": 0.002,
+   "SI": 0.48317492936039047,
+   "SI_ci": [
+    0.29944931391522644,
+    0.6354206193270622
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.024
+  },
+  "cutoff 8 Hz|dynamic|Global kinematics": {
+   "A_task": 0.8023391812865497,
+   "p_task": 0.001,
+   "A_batch": 0.8725,
+   "p_batch": 0.001,
+   "SI": 0.551983361857926,
+   "SI_ci": [
+    0.4404797221134461,
+    0.6571146263345022
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 8 Hz|dynamic|Pressure/grip": {
+   "A_task": 0.8058479532163743,
+   "p_task": 0.001,
+   "A_batch": 0.52,
+   "p_batch": 0.258,
+   "SI": 0.06137832017229008,
+   "SI_ci": [
+    0.0,
+    0.4085673756366826
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.944
+  },
+  "cutoff 8 Hz|dynamic|BE shape (speed-invariant)": {
+   "A_task": 0.7228070175438597,
+   "p_task": 0.013,
+   "A_batch": 0.47375,
+   "p_batch": 0.47,
+   "SI": 0.0,
+   "SI_ci": [
+    0.0,
+    0.40511230666206144
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.944
+  },
+  "cutoff 8 Hz|dynamic|SLN shape (speed-invariant)": {
+   "A_task": 0.6339181286549708,
+   "p_task": 0.06,
+   "A_batch": 0.54125,
+   "p_batch": 0.236,
+   "SI": 0.2354880440679381,
+   "SI_ci": [
+    0.0,
+    0.8576180771997123
+   ],
+   "SI_reportable": false,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.944
+  },
+  "cutoff 8 Hz|dynamic|Global dimensionless": {
+   "A_task": 0.7707602339181286,
+   "p_task": 0.002,
+   "A_batch": 0.80125,
+   "p_batch": 0.001,
+   "SI": 0.5266514165953151,
+   "SI_ci": [
+    0.367706116280296,
+    0.6701462628981253
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|static|BE (all)": {
+   "A_task": 0.6775956284153005,
+   "p_task": 0.038,
+   "A_batch": 0.8255555555555556,
+   "p_batch": 0.001,
+   "SI": 0.6470332693769685,
+   "SI_ci": [
+    0.4857364377972679,
+    0.9114091861598878
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|static|BE timing": {
+   "A_task": 0.7420765027322405,
+   "p_task": 0.007,
+   "A_batch": 0.8322222222222222,
+   "p_batch": 0.002,
+   "SI": 0.5784833010878873,
+   "SI_ci": [
+    0.45042602770476625,
+    0.7646614899932599
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|static|BE geometry": {
+   "A_task": 0.7147540983606557,
+   "p_task": 0.005,
+   "A_batch": 0.7477777777777778,
+   "p_batch": 0.001,
+   "SI": 0.5356988146339542,
+   "SI_ci": [
+    0.30195205898173494,
+    0.8431450589190131
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|static|SLN (all)": {
+   "A_task": 0.8043715846994536,
+   "p_task": 0.001,
+   "A_batch": 0.7777777777777778,
+   "p_batch": 0.002,
+   "SI": 0.4771589486858573,
+   "SI_ci": [
+    0.3241926925395014,
+    0.6102447527376472
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|static|Global kinematics": {
+   "A_task": 0.7672131147540984,
+   "p_task": 0.002,
+   "A_batch": 0.8388888888888889,
+   "p_batch": 0.001,
+   "SI": 0.5591284748309542,
+   "SI_ci": [
+    0.4284391948071567,
+    0.6934893924455096
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|static|Pressure/grip": {
+   "A_task": 0.7770491803278688,
+   "p_task": 0.001,
+   "A_batch": 0.6088888888888889,
+   "p_batch": 0.061,
+   "SI": 0.2821408344345857,
+   "SI_ci": [
+    0.0,
+    0.576954027012994
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.244
+  },
+  "cutoff 20 Hz|static|BE shape (speed-invariant)": {
+   "A_task": 0.6918032786885245,
+   "p_task": 0.016,
+   "A_batch": 0.6866666666666666,
+   "p_batch": 0.016,
+   "SI": 0.4932139763211089,
+   "SI_ci": [
+    0.07102867121317374,
+    0.8065817690978146
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.08
+  },
+  "cutoff 20 Hz|static|SLN shape (speed-invariant)": {
+   "A_task": 0.8316939890710382,
+   "p_task": 0.001,
+   "A_batch": 0.5233333333333333,
+   "p_batch": 0.32,
+   "SI": 0.06572264121902413,
+   "SI_ci": [
+    0.0,
+    0.3498469427928342
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.774
+  },
+  "cutoff 20 Hz|static|Global dimensionless": {
+   "A_task": 0.7530054644808744,
+   "p_task": 0.003,
+   "A_batch": 0.8,
+   "p_batch": 0.001,
+   "SI": 0.5424901185770751,
+   "SI_ci": [
+    0.37653875329016767,
+    0.7279559210070471
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|dynamic|BE (all)": {
+   "A_task": 0.7988304093567251,
+   "p_task": 0.004,
+   "A_batch": 0.8275,
+   "p_batch": 0.001,
+   "SI": 0.5228869540860391,
+   "SI_ci": [
+    0.37960403886687977,
+    0.659171456909623
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|dynamic|BE timing": {
+   "A_task": 0.8292397660818713,
+   "p_task": 0.001,
+   "A_batch": 0.82,
+   "p_batch": 0.001,
+   "SI": 0.4928841650153125,
+   "SI_ci": [
+    0.35741878921394904,
+    0.6029227145805043
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|dynamic|BE geometry": {
+   "A_task": 0.6877192982456141,
+   "p_task": 0.018,
+   "A_batch": 0.8375,
+   "p_batch": 0.001,
+   "SI": 0.6425887265135699,
+   "SI_ci": [
+    0.4728646447563683,
+    0.8513941087050352
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|dynamic|SLN (all)": {
+   "A_task": 0.7473684210526316,
+   "p_task": 0.006,
+   "A_batch": 0.815,
+   "p_batch": 0.001,
+   "SI": 0.5601310248011231,
+   "SI_ci": [
+    0.38225152633081344,
+    0.7362790253018671
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|dynamic|Global kinematics": {
+   "A_task": 0.7672514619883041,
+   "p_task": 0.003,
+   "A_batch": 0.86875,
+   "p_batch": 0.001,
+   "SI": 0.5797942646974312,
+   "SI_ci": [
+    0.45368604445712524,
+    0.7046917121038091
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "cutoff 20 Hz|dynamic|Pressure/grip": {
+   "A_task": 0.8058479532163743,
+   "p_task": 0.001,
+   "A_batch": 0.52,
+   "p_batch": 0.258,
+   "SI": 0.06137832017229008,
+   "SI_ci": [
+    0.0,
+    0.4085673756366826
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.774
+  },
+  "cutoff 20 Hz|dynamic|BE shape (speed-invariant)": {
+   "A_task": 0.8011695906432749,
+   "p_task": 0.001,
+   "A_batch": 0.6975,
+   "p_batch": 0.008,
+   "SI": 0.3960538274355742,
+   "SI_ci": [
+    0.15321089470974075,
+    0.5595443996965577
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.048
+  },
+  "cutoff 20 Hz|dynamic|SLN shape (speed-invariant)": {
+   "A_task": 0.7181286549707603,
+   "p_task": 0.008,
+   "A_batch": 0.23125,
+   "p_batch": 0.969,
+   "SI": 0.0,
+   "SI_ci": [
+    0.0,
+    0.0
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.969
+  },
+  "cutoff 20 Hz|dynamic|Global dimensionless": {
+   "A_task": 0.7567251461988304,
+   "p_task": 0.002,
+   "A_batch": 0.855,
+   "p_batch": 0.001,
+   "SI": 0.5803259882414799,
+   "SI_ci": [
+    0.4395881799389418,
+    0.7334041515458731
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "prominence 20%|static|BE (all)": {
+   "A_task": 0.7289617486338797,
+   "p_task": 0.013,
+   "A_batch": 0.7011111111111111,
+   "p_batch": 0.016,
+   "SI": 0.467621024098937,
+   "SI_ci": [
+    0.1939478983430805,
+    0.6808925250238482
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.128
+  },
+  "prominence 20%|static|BE timing": {
+   "A_task": 0.7879781420765027,
+   "p_task": 0.004,
+   "A_batch": 0.7444444444444445,
+   "p_batch": 0.007,
+   "SI": 0.45911734519329456,
+   "SI_ci": [
+    0.28751610114884985,
+    0.6447381495186807
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.063
+  },
+  "prominence 20%|static|BE geometry": {
+   "A_task": 0.5836065573770491,
+   "p_task": 0.12,
+   "A_batch": 0.5777777777777777,
+   "p_batch": 0.131,
+   "SI": 0.48194130925507894,
+   "SI_ci": [
+    0.0,
+    1.0
+   ],
+   "SI_reportable": false,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.655
+  },
+  "prominence 20%|static|SLN (all)": {
+   "A_task": 0.6469945355191257,
+   "p_task": 0.076,
+   "A_batch": 0.7788888888888889,
+   "p_batch": 0.003,
+   "SI": 0.6548479534664898,
+   "SI_ci": [
+    0.4860362794804648,
+    0.9395257332285761
+   ],
+   "SI_reportable": false,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.03
+  },
+  "prominence 20%|static|Global kinematics": {
+   "A_task": 0.7759562841530054,
+   "p_task": 0.002,
+   "A_batch": 0.8177777777777778,
+   "p_batch": 0.001,
+   "SI": 0.5352190452816297,
+   "SI_ci": [
+    0.4022013246077146,
+    0.6723349428366507
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "prominence 20%|static|Pressure/grip": {
+   "A_task": 0.7770491803278688,
+   "p_task": 0.001,
+   "A_batch": 0.6088888888888889,
+   "p_batch": 0.061,
+   "SI": 0.2821408344345857,
+   "SI_ci": [
+    0.0,
+    0.576954027012994
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.427
+  },
+  "prominence 20%|static|BE shape (speed-invariant)": {
+   "A_task": 0.7792349726775957,
+   "p_task": 0.007,
+   "A_batch": 0.5433333333333333,
+   "p_batch": 0.2,
+   "SI": 0.13433847196340842,
+   "SI_ci": [
+    0.0,
+    0.4609886975164194
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.8
+  },
+  "prominence 20%|static|SLN shape (speed-invariant)": {
+   "A_task": 0.6830601092896175,
+   "p_task": 0.022,
+   "A_batch": 0.41555555555555557,
+   "p_batch": 0.64,
+   "SI": 0.0,
+   "SI_ci": [
+    0.0,
+    0.2516429297602731
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.8
+  },
+  "prominence 20%|static|Global dimensionless": {
+   "A_task": 0.7486338797814208,
+   "p_task": 0.003,
+   "A_batch": 0.7644444444444445,
+   "p_batch": 0.001,
+   "SI": 0.5154075546719682,
+   "SI_ci": [
+    0.31413451566936634,
+    0.7292250840915149
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.7814207650273224,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "prominence 20%|dynamic|BE (all)": {
+   "A_task": 0.8502923976608188,
+   "p_task": 0.001,
+   "A_batch": 0.82875,
+   "p_batch": 0.002,
+   "SI": 0.48413766376368506,
+   "SI_ci": [
+    0.36069824592175886,
+    0.6203545850555083
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.022
+  },
+  "prominence 20%|dynamic|BE timing": {
+   "A_task": 0.87953216374269,
+   "p_task": 0.001,
+   "A_batch": 0.84875,
+   "p_batch": 0.001,
+   "SI": 0.4788665950677012,
+   "SI_ci": [
+    0.36338438840144044,
+    0.5783356432213331
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "prominence 20%|dynamic|BE geometry": {
+   "A_task": 0.6713450292397661,
+   "p_task": 0.023,
+   "A_batch": 0.80625,
+   "p_batch": 0.001,
+   "SI": 0.6412336419989285,
+   "SI_ci": [
+    0.46259487920046566,
+    0.9880634988938588
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "prominence 20%|dynamic|SLN (all)": {
+   "A_task": 0.7730994152046784,
+   "p_task": 0.001,
+   "A_batch": 0.83125,
+   "p_batch": 0.001,
+   "SI": 0.5481100695494406,
+   "SI_ci": [
+    0.3961277434327015,
+    0.718649962435934
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "prominence 20%|dynamic|Global kinematics": {
+   "A_task": 0.8198830409356725,
+   "p_task": 0.001,
+   "A_batch": 0.86125,
+   "p_batch": 0.001,
+   "SI": 0.5303662842485968,
+   "SI_ci": [
+    0.41530270889674603,
+    0.635399797078558
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  },
+  "prominence 20%|dynamic|Pressure/grip": {
+   "A_task": 0.8058479532163743,
+   "p_task": 0.001,
+   "A_batch": 0.52,
+   "p_batch": 0.258,
+   "SI": 0.06137832017229008,
+   "SI_ci": [
+    0.0,
+    0.4085673756366826
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.8
+  },
+  "prominence 20%|dynamic|BE shape (speed-invariant)": {
+   "A_task": 0.7508771929824561,
+   "p_task": 0.006,
+   "A_batch": 0.55375,
+   "p_batch": 0.209,
+   "SI": 0.17644518033258935,
+   "SI_ci": [
+    0.0,
+    0.4796331442510925
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.8
+  },
+  "prominence 20%|dynamic|SLN shape (speed-invariant)": {
+   "A_task": 0.6830409356725147,
+   "p_task": 0.018,
+   "A_batch": 0.61125,
+   "p_batch": 0.093,
+   "SI": 0.3780272734047044,
+   "SI_ci": [
+    0.0,
+    0.7256625865659142
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.558
+  },
+  "prominence 20%|dynamic|Global dimensionless": {
+   "A_task": 0.7929824561403509,
+   "p_task": 0.002,
+   "A_batch": 0.83,
+   "p_batch": 0.001,
+   "SI": 0.5297099408617291,
+   "SI_ci": [
+    0.3875663903569465,
+    0.6600500412350617
+   ],
+   "SI_reportable": true,
+   "A_acq": 0.8128654970760234,
+   "p_batch_holm": 0.018000000000000002
+  }
+ },
+ "_counterfactual": {
+  "cutoff 8 Hz|static|BE (all)": {
+   "auc_orig": 0.7672131147540984,
+   "auc_speed": 0.7978142076502732,
+   "auc_dt9": 0.7508196721311475,
+   "flip_speed": 0.26666666666666666
+  },
+  "cutoff 8 Hz|static|BE timing": {
+   "auc_orig": 0.7639344262295082,
+   "auc_speed": 0.7344262295081967,
+   "auc_dt9": 0.7978142076502732,
+   "flip_speed": 0.2
+  },
+  "cutoff 8 Hz|static|BE geometry": {
+   "auc_orig": 0.6032786885245902,
+   "auc_speed": 0.7180327868852459,
+   "auc_dt9": 0.6196721311475409,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|static|SLN (all)": {
+   "auc_orig": 0.7092896174863388,
+   "auc_speed": 0.6666666666666666,
+   "auc_dt9": 0.7071038251366121,
+   "flip_speed": 0.06666666666666667
+  },
+  "cutoff 8 Hz|static|Global kinematics": {
+   "auc_orig": 0.7169398907103824,
+   "auc_speed": 0.3191256830601093,
+   "auc_dt9": 0.7202185792349727,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|static|Pressure/grip": {
+   "auc_orig": 0.7770491803278688,
+   "auc_speed": 0.774863387978142,
+   "auc_dt9": 0.7792349726775956,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|static|BE shape (speed-invariant)": {
+   "auc_orig": 0.7715846994535519,
+   "auc_speed": 0.8360655737704918,
+   "auc_dt9": 0.8196721311475409,
+   "flip_speed": 0.13333333333333333
+  },
+  "cutoff 8 Hz|static|SLN shape (speed-invariant)": {
+   "auc_orig": 0.7387978142076503,
+   "auc_speed": 0.712568306010929,
+   "auc_dt9": 0.7508196721311475,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|static|Global dimensionless": {
+   "auc_orig": 0.6786885245901639,
+   "auc_speed": 0.41420765027322404,
+   "auc_dt9": 0.6863387978142076,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|dynamic|BE (all)": {
+   "auc_orig": 0.8327485380116959,
+   "auc_speed": 0.8631578947368421,
+   "auc_dt9": 0.8339181286549708,
+   "flip_speed": 0.06666666666666667
+  },
+  "cutoff 8 Hz|dynamic|BE timing": {
+   "auc_orig": 0.8690058479532163,
+   "auc_speed": 0.8175438596491228,
+   "auc_dt9": 0.863157894736842,
+   "flip_speed": 0.4
+  },
+  "cutoff 8 Hz|dynamic|BE geometry": {
+   "auc_orig": 0.7871345029239766,
+   "auc_speed": 0.7169590643274855,
+   "auc_dt9": 0.7789473684210526,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|dynamic|SLN (all)": {
+   "auc_orig": 0.7941520467836257,
+   "auc_speed": 0.7380116959064328,
+   "auc_dt9": 0.8023391812865497,
+   "flip_speed": 0.13333333333333333
+  },
+  "cutoff 8 Hz|dynamic|Global kinematics": {
+   "auc_orig": 0.8023391812865498,
+   "auc_speed": 0.48771929824561405,
+   "auc_dt9": 0.7964912280701755,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|dynamic|Pressure/grip": {
+   "auc_orig": 0.8058479532163744,
+   "auc_speed": 0.8035087719298246,
+   "auc_dt9": 0.8058479532163744,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|dynamic|BE shape (speed-invariant)": {
+   "auc_orig": 0.7228070175438597,
+   "auc_speed": 0.816374269005848,
+   "auc_dt9": 0.7169590643274854,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|dynamic|SLN shape (speed-invariant)": {
+   "auc_orig": 0.6339181286549708,
+   "auc_speed": 0.7099415204678362,
+   "auc_dt9": 0.6385964912280702,
+   "flip_speed": 0.0
+  },
+  "cutoff 8 Hz|dynamic|Global dimensionless": {
+   "auc_orig": 0.7707602339181285,
+   "auc_speed": 0.4619883040935673,
+   "auc_dt9": 0.7742690058479531,
+   "flip_speed": 0.0
+  },
+  "cutoff 20 Hz|static|BE (all)": {
+   "auc_orig": 0.6775956284153004,
+   "auc_speed": 0.6415300546448088,
+   "auc_dt9": 0.7027322404371584,
+   "flip_speed": 0.13333333333333333
+  },
+  "cutoff 20 Hz|static|BE timing": {
+   "auc_orig": 0.7420765027322404,
+   "auc_speed": 0.6120218579234973,
+   "auc_dt9": 0.7420765027322405,
+   "flip_speed": 0.13333333333333333
+  },
+  "cutoff 20 Hz|static|BE geometry": {
+   "auc_orig": 0.7147540983606557,
+   "auc_speed": 0.5748633879781421,
+   "auc_dt9": 0.7551912568306011,
+   "flip_speed": 0.06666666666666667
+  },
+  "cutoff 20 Hz|static|SLN (all)": {
+   "auc_orig": 0.8043715846994536,
+   "auc_speed": 0.5551912568306011,
+   "auc_dt9": 0.8601092896174864,
+   "flip_speed": 0.3333333333333333
+  },
+  "cutoff 20 Hz|static|Global kinematics": {
+   "auc_orig": 0.7672131147540984,
+   "auc_speed": 0.3016393442622951,
+   "auc_dt9": 0.7792349726775957,
+   "flip_speed": 0.0
+  },
+  "cutoff 20 Hz|static|Pressure/grip": {
+   "auc_orig": 0.7770491803278688,
+   "auc_speed": 0.774863387978142,
+   "auc_dt9": 0.7792349726775956,
+   "flip_speed": 0.0
+  },
+  "cutoff 20 Hz|static|BE shape (speed-invariant)": {
+   "auc_orig": 0.6918032786885246,
+   "auc_speed": 0.6557377049180328,
+   "auc_dt9": 0.701639344262295,
+   "flip_speed": 0.0
+  },
+  "cutoff 20 Hz|static|SLN shape (speed-invariant)": {
+   "auc_orig": 0.8316939890710381,
+   "auc_speed": 0.6076502732240436,
+   "auc_dt9": 0.8841530054644808,
+   "flip_speed": 0.26666666666666666
+  },
+  "cutoff 20 Hz|static|Global dimensionless": {
+   "auc_orig": 0.7530054644808744,
+   "auc_speed": 0.4131147540983607,
+   "auc_dt9": 0.7650273224043715,
+   "flip_speed": 0.06666666666666667
+  },
+  "cutoff 20 Hz|dynamic|BE (all)": {
+   "auc_orig": 0.7988304093567252,
+   "auc_speed": 0.7894736842105262,
+   "auc_dt9": 0.7461988304093568,
+   "flip_speed": 0.06666666666666667
+  },
+  "cutoff 20 Hz|dynamic|BE timing": {
+   "auc_orig": 0.8292397660818712,
+   "auc_speed": 0.7637426900584795,
+   "auc_dt9": 0.7894736842105262,
+   "flip_speed": 0.13333333333333333
+  },
+  "cutoff 20 Hz|dynamic|BE geometry": {
+   "auc_orig": 0.687719298245614,
+   "auc_speed": 0.5029239766081871,
+   "auc_dt9": 0.7181286549707603,
+   "flip_speed": 0.0
+  },
+  "cutoff 20 Hz|dynamic|SLN (all)": {
+   "auc_orig": 0.7473684210526315,
+   "auc_speed": 0.560233918128655,
+   "auc_dt9": 0.7391812865497076,
+   "flip_speed": 0.2
+  },
+  "cutoff 20 Hz|dynamic|Global kinematics": {
+   "auc_orig": 0.767251461988304,
+   "auc_speed": 0.47836257309941516,
+   "auc_dt9": 0.7883040935672514,
+   "flip_speed": 0.0
+  },
+  "cutoff 20 Hz|dynamic|Pressure/grip": {
+   "auc_orig": 0.8058479532163744,
+   "auc_speed": 0.8035087719298246,
+   "auc_dt9": 0.8058479532163744,
+   "flip_speed": 0.0
+  },
+  "cutoff 20 Hz|dynamic|BE shape (speed-invariant)": {
+   "auc_orig": 0.8011695906432748,
+   "auc_speed": 0.6830409356725146,
+   "auc_dt9": 0.8128654970760233,
+   "flip_speed": 0.13333333333333333
+  },
+  "cutoff 20 Hz|dynamic|SLN shape (speed-invariant)": {
+   "auc_orig": 0.7181286549707602,
+   "auc_speed": 0.5380116959064327,
+   "auc_dt9": 0.760233918128655,
+   "flip_speed": 0.0
+  },
+  "cutoff 20 Hz|dynamic|Global dimensionless": {
+   "auc_orig": 0.7567251461988305,
+   "auc_speed": 0.42690058479532156,
+   "auc_dt9": 0.776608187134503,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|static|BE (all)": {
+   "auc_orig": 0.7289617486338799,
+   "auc_speed": 0.6633879781420765,
+   "auc_dt9": 0.707103825136612,
+   "flip_speed": 0.2
+  },
+  "prominence 20%|static|BE timing": {
+   "auc_orig": 0.7879781420765026,
+   "auc_speed": 0.726775956284153,
+   "auc_dt9": 0.7912568306010928,
+   "flip_speed": 0.13333333333333333
+  },
+  "prominence 20%|static|BE geometry": {
+   "auc_orig": 0.5836065573770491,
+   "auc_speed": 0.6612021857923498,
+   "auc_dt9": 0.5693989071038251,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|static|SLN (all)": {
+   "auc_orig": 0.6469945355191257,
+   "auc_speed": 0.6076502732240436,
+   "auc_dt9": 0.6775956284153005,
+   "flip_speed": 0.13333333333333333
+  },
+  "prominence 20%|static|Global kinematics": {
+   "auc_orig": 0.7759562841530054,
+   "auc_speed": 0.29508196721311475,
+   "auc_dt9": 0.7770491803278688,
+   "flip_speed": 0.06666666666666667
+  },
+  "prominence 20%|static|Pressure/grip": {
+   "auc_orig": 0.7770491803278688,
+   "auc_speed": 0.774863387978142,
+   "auc_dt9": 0.7792349726775956,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|static|BE shape (speed-invariant)": {
+   "auc_orig": 0.7792349726775956,
+   "auc_speed": 0.7704918032786885,
+   "auc_dt9": 0.791256830601093,
+   "flip_speed": 0.06666666666666667
+  },
+  "prominence 20%|static|SLN shape (speed-invariant)": {
+   "auc_orig": 0.6830601092896174,
+   "auc_speed": 0.6863387978142077,
+   "auc_dt9": 0.7344262295081967,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|static|Global dimensionless": {
+   "auc_orig": 0.7486338797814207,
+   "auc_speed": 0.40218579234972673,
+   "auc_dt9": 0.7551912568306011,
+   "flip_speed": 0.06666666666666667
+  },
+  "prominence 20%|dynamic|BE (all)": {
+   "auc_orig": 0.8502923976608188,
+   "auc_speed": 0.7707602339181286,
+   "auc_dt9": 0.8339181286549707,
+   "flip_speed": 0.4666666666666667
+  },
+  "prominence 20%|dynamic|BE timing": {
+   "auc_orig": 0.87953216374269,
+   "auc_speed": 0.8128654970760234,
+   "auc_dt9": 0.8690058479532163,
+   "flip_speed": 0.2
+  },
+  "prominence 20%|dynamic|BE geometry": {
+   "auc_orig": 0.671345029239766,
+   "auc_speed": 0.5894736842105264,
+   "auc_dt9": 0.7263157894736841,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|dynamic|SLN (all)": {
+   "auc_orig": 0.7730994152046783,
+   "auc_speed": 0.6643274853801169,
+   "auc_dt9": 0.839766081871345,
+   "flip_speed": 0.4
+  },
+  "prominence 20%|dynamic|Global kinematics": {
+   "auc_orig": 0.8198830409356724,
+   "auc_speed": 0.47953216374269003,
+   "auc_dt9": 0.8409356725146198,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|dynamic|Pressure/grip": {
+   "auc_orig": 0.8058479532163744,
+   "auc_speed": 0.8035087719298246,
+   "auc_dt9": 0.8058479532163744,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|dynamic|BE shape (speed-invariant)": {
+   "auc_orig": 0.750877192982456,
+   "auc_speed": 0.856140350877193,
+   "auc_dt9": 0.7485380116959064,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|dynamic|SLN shape (speed-invariant)": {
+   "auc_orig": 0.6830409356725147,
+   "auc_speed": 0.7321637426900586,
+   "auc_dt9": 0.711111111111111,
+   "flip_speed": 0.0
+  },
+  "prominence 20%|dynamic|Global dimensionless": {
+   "auc_orig": 0.7929824561403509,
+   "auc_speed": 0.4421052631578947,
+   "auc_dt9": 0.816374269005848,
+   "flip_speed": 0.0
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "n_sim": 1000,
+ "n_perm": 999,
+ "rho": 0.5,
+ "alpha": 0.05,
+ "seed": 0,
+ "n": {
+  "control": 15,
+  "A": 25,
+  "B": 36
+ },
+ "results": {
+  "Null, no shortcut|speed-dependent": {
+   "reject_batch": 0.034,
+   "se": 0.005730968504537431,
+   "reject_task": 0.047,
+   "mean_A_batch": 0.46265666666666666,
+   "mean_A_task": 0.46048415300546447,
+   "SI_median": 0.0,
+   "SI_iqr": [
+    0.0,
+    0.16343511676423828
+   ]
+  },
+  "Null, no shortcut|speed-invariant": {
+   "reject_batch": 0.06,
+   "se": 0.007509993342207435,
+   "reject_task": 0.04,
+   "mean_A_batch": 0.4754011111111111,
+   "mean_A_task": 0.4662185792349727,
+   "SI_median": 0.0,
+   "SI_iqr": [
+    0.0,
+    0.17903777527558332
+   ]
+  },
+  "Very weak shortcut (-0.1 / +0.15)|speed-dependent": {
+   "reject_batch": 0.723,
+   "se": 0.014151713677148785,
+   "reject_task": 0.044,
+   "mean_A_batch": 0.6861022222222223,
+   "mean_A_task": 0.46369289617486337,
+   "SI_median": 0.5064251979838836,
+   "SI_iqr": [
+    0.3615233951617836,
+    0.5699277111785419
+   ]
+  },
+  "Very weak shortcut (-0.1 / +0.15)|speed-invariant": {
+   "reject_batch": 0.056,
+   "se": 0.007270763371201128,
+   "reject_task": 0.044,
+   "mean_A_batch": 0.47120000000000006,
+   "mean_A_task": 0.4584284153005464,
+   "SI_median": 0.0,
+   "SI_iqr": [
+    0.0,
+    0.21620384236407342
+   ]
+  },
+  "Weak shortcut (-0.3 / +0.4)|speed-dependent": {
+   "reject_batch": 1.0,
+   "se": 0.0,
+   "reject_task": 0.064,
+   "mean_A_batch": 0.9598055555555556,
+   "mean_A_task": 0.4854710382513661,
+   "SI_median": 0.7130190881593513,
+   "SI_iqr": [
+    0.668679403651859,
+    0.7366068696491204
+   ]
+  },
+  "Weak shortcut (-0.3 / +0.4)|speed-invariant": {
+   "reject_batch": 0.042,
+   "se": 0.0063431853196954605,
+   "reject_task": 0.058,
+   "mean_A_batch": 0.46682444444444443,
+   "mean_A_task": 0.46871693989071034,
+   "SI_median": 0.0,
+   "SI_iqr": [
+    0.0,
+    0.16235360958450706
+   ]
+  },
+  "Strong shortcut (-0.8 / +1.2)|speed-dependent": {
+   "reject_batch": 1.0,
+   "se": 0.0,
+   "reject_task": 0.076,
+   "mean_A_batch": 1.0,
+   "mean_A_task": 0.5092185792349727,
+   "SI_median": 0.7343518117734356,
+   "SI_iqr": [
+    0.7043892411579673,
+    0.7527770175799878
+   ]
+  },
+  "Strong shortcut (-0.8 / +1.2)|speed-invariant": {
+   "reject_batch": 0.052,
+   "se": 0.007021111023192838,
+   "reject_task": 0.04,
+   "mean_A_batch": 0.4747988888888889,
+   "mean_A_task": 0.46187540983606556,
+   "SI_median": 0.02657999101378082,
+   "SI_iqr": [
+    0.0,
+    0.2660764707448206
+   ]
+  },
+  "Disease effect, no shortcut|speed-dependent": {
+   "reject_batch": 0.049,
+   "se": 0.006826346021115542,
+   "reject_task": 0.997,
+   "mean_A_batch": 0.46487666666666666,
+   "mean_A_task": 0.8717901639344262,
+   "SI_median": 0.0,
+   "SI_iqr": [
+    0.0,
+    0.11097634930260773
+   ]
+  },
+  "Disease effect, no shortcut|speed-invariant": {
+   "reject_batch": 0.039,
+   "se": 0.006122009474020765,
+   "reject_task": 0.998,
+   "mean_A_batch": 0.46536111111111117,
+   "mean_A_task": 0.8646524590163934,
+   "SI_median": 0.0,
+   "SI_iqr": [
+    0.0,
+    0.11694750737000412
+   ]
+  },
+  "Disease effect + weak shortcut|speed-dependent": {
+   "reject_batch": 1.0,
+   "se": 0.0,
+   "reject_task": 0.999,
+   "mean_A_batch": 0.9609522222222222,
+   "mean_A_task": 0.8610655737704919,
+   "SI_median": 0.5586184455187803,
+   "SI_iqr": [
+    0.5329423327114097,
+    0.5877939090202379
+   ]
+  },
+  "Disease effect + weak shortcut|speed-invariant": {
+   "reject_batch": 0.037,
+   "se": 0.005969170796685248,
+   "reject_task": 0.996,
+   "mean_A_batch": 0.4591722222222222,
+   "mean_A_task": 0.862193442622951,
+   "SI_median": 0.0,
+   "SI_iqr": [
+    0.0,
+    0.09152113713608014
+   ]
+  },
+  "Disease effect + strong shortcut|speed-dependent": {
+   "reject_batch": 1.0,
+   "se": 0.0,
+   "reject_task": 0.998,
+   "mean_A_batch": 1.0,
+   "mean_A_task": 0.8361366120218579,
+   "SI_median": 0.5933852140077821,
+   "SI_iqr": [
+    0.5697384806973848,
+    0.6241473396998636
+   ]
+  },
+  "Disease effect + strong shortcut|speed-invariant": {
+   "reject_batch": 0.045,
+   "se": 0.0065555320150236475,
+   "reject_task": 0.997,
+   "mean_A_batch": 0.47341222222222223,
+   "mean_A_task": 0.8590765027322405,
+   "SI_median": 0.0,
+   "SI_iqr": [
+    0.0,
+    0.12583806085611132
+   ]
+  }
+ }
+}
